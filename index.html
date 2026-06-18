@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eternal Photography</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+html{scroll-behavior:smooth}
+body{background:#090909;color:#fff;font-family:Arial,sans-serif}
+.hero{height:100vh;background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.7)),url('https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1800&q=80') center/cover}
+.glass{background:rgba(255,255,255,.05);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.1)}
+.gold{color:#facc15}
+.gallery img{height:250px;width:100%;object-fit:cover;border-radius:12px;transition:.4s}
+.gallery img:hover{transform:scale(1.08)}
+.hidden-site{display:none}
+</style>
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="loginPage" class="min-h-screen flex items-center justify-center">
+<div class="glass p-8 rounded-3xl w-96">
+<h1 class="text-4xl font-bold text-center gold mb-6">Eternal Photography</h1>
+<form id="loginForm">
+<input type="email" required placeholder="Email" class="w-full p-3 text-black rounded mb-4">
+<input type="tel" required placeholder="Phone Number" class="w-full p-3 text-black rounded mb-4">
+<button class="w-full bg-yellow-400 text-black font-bold p-3 rounded">ENTER STUDIO</button>
+</form>
+</div>
+</div>
+
+<!-- WEBSITE -->
+<div id="site" class="hidden-site">
+
+<nav class="fixed top-0 w-full glass z-50">
+<div class="max-w-7xl mx-auto flex justify-between items-center p-5">
+<h1 class="text-2xl font-bold gold">Eternal Photography</h1>
+<div class="hidden md:flex gap-6">
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#gallery">Gallery</a>
+<a href="#pricing">Pricing</a>
+<a href="#reviews">Reviews</a>
+<a href="#booking">Book</a>
+<a href="#contact">Contact</a>
+</div>
+</div>
+</nav>
+
+<section class="hero flex items-center justify-center text-center">
+<div>
+<h1 class="text-6xl md:text-8xl font-extrabold">
+Capture <span class="gold">Timeless</span> Moments
+</h1>
+<p class="text-xl mt-4">Wedding • Portrait • Fashion • Event Photography</p>
+<a href="#booking" class="inline-block mt-8 bg-yellow-400 text-black px-8 py-4 rounded-full font-bold">
+Book Session
+</a>
+</div>
+</section>
+
+<section id="about" class="py-20 max-w-6xl mx-auto px-6">
+<h2 class="text-5xl text-center font-bold gold mb-10">About Us</h2>
+<div class="grid md:grid-cols-2 gap-10 items-center">
+<img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1200&q=80" class="rounded-2xl">
+<p class="text-lg leading-8">
+Eternal Photography specializes in luxury weddings, portraits,
+fashion shoots and cinematic storytelling. We transform moments
+into timeless memories.
+</p>
+</div>
+</section>
+
+<section class="bg-zinc-900 py-20">
+<div class="grid md:grid-cols-4 text-center gap-8 max-w-6xl mx-auto">
+<div><h2 class="text-5xl gold font-bold">2500+</h2><p>Happy Clients</p></div>
+<div><h2 class="text-5xl gold font-bold">5000+</h2><p>Photos Delivered</p></div>
+<div><h2 class="text-5xl gold font-bold">15+</h2><p>Years Experience</p></div>
+<div><h2 class="text-5xl gold font-bold">120+</h2><p>Awards Won</p></div>
+</div>
+</section>
+
+<section id="services" class="py-20">
+<h2 class="text-5xl text-center font-bold gold mb-10">Premium Services</h2>
+<div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-6 px-6">
+<div class="glass p-6 rounded-xl">Wedding Photography</div>
+<div class="glass p-6 rounded-xl">Pre Wedding Shoot</div>
+<div class="glass p-6 rounded-xl">Portrait Photography</div>
+<div class="glass p-6 rounded-xl">Fashion Photography</div>
+<div class="glass p-6 rounded-xl">Corporate Events</div>
+<div class="glass p-6 rounded-xl">Birthday Photography</div>
+<div class="glass p-6 rounded-xl">Drone Photography</div>
+<div class="glass p-6 rounded-xl">Cinematic Videography</div>
+</div>
+</section>
+
+<section id="gallery" class="bg-zinc-900 py-20">
+<h2 class="text-5xl text-center font-bold gold mb-10">Luxury Gallery</h2>
+<div class="gallery max-w-7xl mx-auto grid md:grid-cols-4 gap-4 px-6">
+<img src="https://picsum.photos/seed/1/800/600">
+<img src="https://picsum.photos/seed/2/800/600">
+<img src="https://picsum.photos/seed/3/800/600">
+<img src="https://picsum.photos/seed/4/800/600">
+<img src="https://picsum.photos/seed/5/800/600">
+<img src="https://picsum.photos/seed/6/800/600">
+<img src="https://picsum.photos/seed/7/800/600">
+<img src="https://picsum.photos/seed/8/800/600">
+<img src="https://picsum.photos/seed/9/800/600">
+<img src="https://picsum.photos/seed/10/800/600">
+<img src="https://picsum.photos/seed/11/800/600">
+<img src="https://picsum.photos/seed/12/800/600">
+</div>
+</section>
+
+<section id="pricing" class="py-20">
+<h2 class="text-5xl text-center font-bold gold mb-10">Packages</h2>
+<div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-6 px-6">
+<div class="glass p-8 rounded-xl text-center">
+<h3 class="text-2xl font-bold">Silver</h3>
+<p class="gold text-3xl mt-4">₹25,000</p>
+</div>
+<div class="glass p-8 rounded-xl text-center">
+<h3 class="text-2xl font-bold">Gold</h3>
+<p class="gold text-3xl mt-4">₹50,000</p>
+</div>
+<div class="glass p-8 rounded-xl text-center">
+<h3 class="text-2xl font-bold">Platinum</h3>
+<p class="gold text-3xl mt-4">₹90,000</p>
+</div>
+</div>
+</section>
+
+<section id="reviews" class="bg-zinc-900 py-20">
+<h2 class="text-5xl text-center font-bold gold mb-10">Client Reviews</h2>
+<div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-6 px-6">
+<div class="glass p-6 rounded-xl">★★★★★<br><br>Priya Sharma, Delhi<br>"Amazing wedding coverage."</div>
+<div class="glass p-6 rounded-xl">★★★★★<br><br>Rahul Verma, Mumbai<br>"Professional and creative."</div>
+<div class="glass p-6 rounded-xl">★★★★★<br><br>Ananya Das, Kolkata<br>"Beautiful engagement shoot."</div>
+<div class="glass p-6 rounded-xl">★★★★★<br><br>Arjun Singh, Jaipur<br>"Highly recommended."</div>
+<div class="glass p-6 rounded-xl">★★★★★<br><br>Sneha Patel, Ahmedabad<br>"Worth every rupee."</div>
+<div class="glass p-6 rounded-xl">★★★★★<br><br>Vikram Rao, Hyderabad<br>"Best photography service."</div>
+</div>
+</section>
+
+<section id="booking" class="py-20">
+<h2 class="text-5xl text-center font-bold gold mb-10">Book Appointment</h2>
+<div class="max-w-xl mx-auto glass p-8 rounded-xl">
+<form id="bookingForm">
+<input type="text" required placeholder="Full Name" class="w-full p-3 text-black rounded mb-4">
+<input type="email" required placeholder="Email" class="w-full p-3 text-black rounded mb-4">
+<input type="date" required class="w-full p-3 text-black rounded mb-4">
+<select class="w-full p-3 text-black rounded mb-4">
+<option>Wedding</option>
+<option>Portrait</option>
+<option>Fashion</option>
+<option>Event</option>
+</select>
+<button class="w-full bg-yellow-400 text-black p-3 font-bold rounded">
+Book Session
+</button>
+</form>
+</div>
+</section>
+
+<section id="contact" class="bg-zinc-900 py-20">
+<h2 class="text-5xl text-center font-bold gold mb-10">Contact Us</h2>
+<div class="max-w-xl mx-auto glass p-8 rounded-xl">
+<form id="contactForm">
+<input type="text" placeholder="Name" required class="w-full p-3 text-black rounded mb-4">
+<input type="email" placeholder="Email" required class="w-full p-3 text-black rounded mb-4">
+<textarea placeholder="Message" required class="w-full p-3 text-black rounded mb-4"></textarea>
+<button class="w-full bg-yellow-400 text-black p-3 font-bold rounded">
+Send Message
+</button>
+</form>
+</div>
+</section>
+
+<footer class="text-center py-10 border-t border-gray-800">
+<h2 class="text-2xl font-bold gold">Eternal Photography</h2>
+<p class="text-gray-400 mt-2">Capturing Memories Forever</p>
+</footer>
+
+</div>
+
+<script>
+if(localStorage.getItem("epLogin")){
+document.getElementById("loginPage").style.display="none";
+document.getElementById("site").style.display="block";
+}
+
+document.getElementById("loginForm").addEventListener("submit",function(e){
+e.preventDefault();
+localStorage.setItem("epLogin","true");
+document.getElementById("loginPage").style.display="none";
+document.getElementById("site").style.display="block";
+});
+
+document.getElementById("bookingForm").addEventListener("submit",function(e){
+e.preventDefault();
+alert("🎉 Thank you! Your appointment has been booked successfully.");
+});
+
+document.getElementById("contactForm").addEventListener("submit",function(e){
+e.preventDefault();
+alert("✅ Message sent successfully.");
+});
+</script>
+
+</body>
+</html>
